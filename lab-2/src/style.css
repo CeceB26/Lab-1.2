@@ -1,0 +1,96 @@
+/* Left-side border on the html element */
+html {
+  border-left: 5px solid lightgray;
+}
+
+/* Body sizing + font + centered max width */
+body {
+  min-height: 100vh;
+  font-family: sans-serif;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+/* Fix border too close + margin collapse */
+header,
+main,
+footer {
+  padding: 1rem 2rem;
+}
+
+/* H1 tomato */
+h1 {
+  color: tomato;
+  margin: 0;
+}
+
+/* Images full width */
+img {
+  width: 100%;
+  display: block;
+}
+
+/* Navigation base styles (use class so other ULs can still be bulleted) */
+.nav-list {
+  padding: 0;
+  list-style-type: none;
+  display: flex;
+  margin: 0;
+  gap: 1rem;
+}
+
+.nav-top {
+  justify-content: space-between;
+}
+
+.nav-footer {
+  justify-content: flex-start;
+}
+
+/* Nav link colors */
+.nav-top a {
+  color: lightgray;
+  text-decoration: none;
+}
+
+.nav-footer a {
+  color: tomato;
+  text-decoration: none;
+}
+
+/* Blog post title larger */
+.article-title {
+  font-size: 1.6rem;
+  margin-bottom: 0.5rem;
+}
+
+/* "continues..." right aligned, bold, tomato */
+.article-continue {
+  display: block;
+  text-align: right;
+  font-weight: bold;
+  color: tomato;
+  text-decoration: none;
+}
+
+/* Article spacing + border + padding bottom */
+article {
+  margin-bottom: 4rem;
+  border-bottom: 1px solid lightgray;
+  padding-bottom: 2rem;
+}
+
+/* Drop cap first letter (inside article paragraphs) */
+article p::first-letter {
+  color: lightgray;
+  font-size: 3rem;
+  font-weight: bold;
+  float: left;
+  line-height: 1;
+  padding-right: 0.5rem;
+}
+
+/* Copyright lightgray */
+.copyright {
+  color: lightgray;
+}
