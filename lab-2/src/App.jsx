@@ -15,30 +15,43 @@ export default function App() {
   ];
 
   const footerNavLinks = [
-    { href: "#privacy", label: "Privacy" },
-    { href: "#terms", label: "Terms" },
-    { href: "#support", label: "Support" },
+    { href: "#home", label: "Home" },
+    { href: "#womens", label: "Women's" },
+    { href: "#mens", label: "Men's" },
+    { href: "#street", label: "On the Street" },
+    { href: "#catwalk", label: "The Catwalk" },
+    { href: "#adwatch", label: "On the AdWatch" },
+    { href: "#about", label: "On the About" },
+    { href: "#tips", label: "Tips" },
+
   ];
 
   const posts = [
     {
       id: 1,
       title: "On the Street in Brooklyn",
-      imageSrc: "/assets/blog-image-1.jpg",
-      imageAlt: "A scenic placeholder image for blog post one",
+      imageSrc: "https://ps-react-curriculum.herokuapp.com/fashionblog/blog-image-1.jpg",
+      imageAlt: "Fashionblog image",
       text:
-        "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Officia, cupiditate. " +
-        "Illum, provident. Dignissimos, esse.",
+        "Cray stunt, dolor sit amet consectetur adipiscing elit. " +
+        "Fendi is on another level. " +
+        "Aenean sit amet gravida nisi, et faucibus enim. " +
+        "Pellentesque eget odio sed dolor dignissim semper. " +
+        "Nulla vel metus scelerisque ante sollicitudin commodo.",
       continueHref: "#post-1",
     },
     {
       id: 2,
-      title: "Blog Post Two",
-      imageSrc: "https://picsum.photos/seed/post2/1200/500",
-      imageAlt: "A scenic placeholder image for blog post two",
+      date: "2020-11-20",
+      title: "Vintage in Vogue",
+      imageSrc: "https://ps-react-curriculum.herokuapp.com/fashionblog/blog-image-2.jpg",
+      imageAlt: "Fashionblog image2",
       text:
-        "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Sed, quaerat. " +
-        "Quibusdam, beatae. Voluptatibus, optio.",
+        "Selfies stunt, dolor sit amet consectetur adipiscing elit. " +
+        "Fendi is on another level. " +
+        "Aenean sit amet gravida nisi, et faucibus enim. " +
+        "Pellentesque eget odio sed dolor dignissim semper. " +
+        "Nulla vel metus scelerisque ante sollicitudin commodo.",
       continueHref: "#post-2",
     },
   ];
